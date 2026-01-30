@@ -1,0 +1,242 @@
+/* Reset e Base */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background-color: #000000;
+    color: #ffffff;
+    line-height: 1.6;
+    scroll-behavior: smooth;
+}
+
+.container {
+    width: 85%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Header */
+#header {
+    background-color: #111111;
+    padding: 20px 0;
+    border-bottom: 2px solid #ff0000;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+#header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-weight: bold;
+    font-size: 24px;
+    letter-spacing: 1px;
+}
+
+.logo span {
+    color: #ff0000;
+}
+
+.menu {
+    list-style: none;
+    display: flex;
+}
+
+.menu li {
+    margin-left: 20px;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.menu a:hover {
+    color: #ff0000;
+}
+
+/* Hero Section */
+#hero-section {
+    padding: 120px 0;
+    text-align: center;
+    /* Nova imagem de fundo: Código de programação em tela escura */
+    background: linear-gradient(rgba(0,0,0,0.8), rgba(0,0,0,0.8)), url('https://images.unsplash.com/photo-1555066931-4365d14bab8c?q=80&w=1920&auto=format&fit=crop');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+#hero-section h1 {
+    font-size: clamp(30px, 5vw, 60px);
+    margin-bottom: 15px;
+}
+
+.botao-principal {
+    background-color: #ff0000;
+    color: white;
+    padding: 15px 40px;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    margin-top: 20px;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.botao-principal:hover {
+    background-color: #cc0000;
+    transform: scale(1.05);
+}
+
+/* Sobre */
+#sobre {
+    padding: 80px 0;
+    background-color: #0a0a0a;
+}
+
+#sobre h2 {
+    color: #ff0000;
+    margin-bottom: 20px;
+    font-size: 32px;
+}
+
+/* Projetos */
+#projetos {
+    padding: 80px 0;
+}
+
+.lista-projetos {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap; 
+    gap: 20px;
+}
+
+.card {
+    background-color: #1a1a1a;
+    width: 31%;
+    margin-bottom: 30px;
+    border: 1px solid #333;
+    border-radius: 8px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.card:hover {
+    border-color: #ff0000;
+    transform: translateY(-5px);
+}
+
+.card-topo {
+    height: 180px;
+    background-color: #333;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.card-topo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Faz a foto preencher sem deformar */
+    transition: 0.5s;
+}
+
+.card:hover .card-topo img {
+    transform: scale(1.1);
+}
+
+.card-corpo {
+    padding: 20px;
+}
+
+.card-corpo h3 {
+    margin-bottom: 10px;
+    font-size: 20px;
+}
+
+.card-corpo p {
+    color: #ccc;
+    font-size: 14px;
+    margin-bottom: 20px;
+    height: 45px; /* Mantém o alinhamento dos textos */
+}
+
+.card-corpo a {
+    color: #ff0000;
+    text-decoration: none;
+    font-weight: bold;
+    display: inline-block;
+}
+
+.card-corpo a:hover {
+    text-decoration: underline;
+}
+
+/* Footer */
+#footer {
+    padding: 60px 0;
+    text-align: center;
+    background-color: #111111;
+    border-top: 1px solid #333;
+}
+
+.redes a {
+    color: #ff0000;
+    text-decoration: none;
+    margin: 0 10px;
+}
+
+/* Botão Whatsapp */
+.btn-whatsapp {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    background-color: #25d366; /* Cor padrão do Zap */
+    color: white;
+    padding: 15px 25px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: bold;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+    z-index: 1000;
+    transition: 0.3s;
+}
+
+.btn-whatsapp:hover {
+    background-color: #1eb956;
+    transform: scale(1.1);
+}
+
+/* Responsividade */
+@media (max-width: 992px) {
+    .card {
+        width: 48%;
+    }
+}
+
+@media (max-width: 768px) {
+    .container {
+        width: 90%;
+    }
+    .card {
+        width: 100%;
+    }
+    .menu {
+        display: none; /* Menu some no mobile */
+    }
+    #hero-section h1 {
+        font-size: 35px;
+    }
+}
